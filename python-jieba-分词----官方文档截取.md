@@ -1,9 +1,3 @@
----
-title: python-jieba 分词 -- 官方文档截取
-date: 2016-05-18 11:51:17
-tags: 中文分词
----
-
 # jieba
 
 “结巴”中文分词：做最好的 Python 中文分词组件
@@ -388,4 +382,5 @@ https://github.com/fxsjy/jieba/blob/master/Changelog
 
 
 
-> https://github.com/fxsjy/jieba
+> 参考链接
+https://github.com/fxsjy/jieba
