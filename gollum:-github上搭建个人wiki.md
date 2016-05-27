@@ -10,7 +10,7 @@
 
 ### git clone下相应维基的git地址
 
-<pre>git clone git@github.com:Shuang0420/Shuang0420.github.io wiki</pre>
+<pre> git clone git@github.com:Shuang0420/Shuang0420.github.io.wiki.git wiki</pre>
 
 如果你之前没有设置git密钥，可以参照以下步骤先做配置，如果已经设置，请忽略。
 
@@ -162,4 +162,3 @@ cd ~/wiki
 git add .
 git commit -am"first commit"
 git push</pre>
-
