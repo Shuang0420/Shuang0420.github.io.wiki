@@ -114,3 +114,6 @@ os.stat(path).st_mtime#获取文件的修改时间
 os.stat(path).st_ctime #获取文件修改时间
 os.path.getctime(name)#获取文件的创建时间
 </pre>
+
+> 参考链接
+http://blog.csdn.net/w122079514/article/details/16864403
