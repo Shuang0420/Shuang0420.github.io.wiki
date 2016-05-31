@@ -20,6 +20,14 @@ no sheet in 测试结果日报05月10日.xlsx named Sheet1
 </pre>
 
 ### 原因
+请注意我在文件开头定义了编码方式
+<pre># -*- coding: utf-8 -*-</pre>
+<pre>
+import sys
+reload(sys)
+sys.setdefaultencoding('utf8')
+</pre>
+
 bk.sheet_by_name(sheetname)要求的sheetname是一个unicode的串, 而定义的sheetname是utf8，因此需要decode。
 
 ### 解决
