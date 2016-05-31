@@ -1,3 +1,4 @@
+这是在用gensim的doc2vec时infer向量遇到的错误。
 ### 错误代码
 <pre>
 # infer the vector
