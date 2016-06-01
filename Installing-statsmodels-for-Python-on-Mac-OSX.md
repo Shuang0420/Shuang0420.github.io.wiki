@@ -11,6 +11,8 @@ if following error
 then try
 <pre>pip --default-timeout=100 install -U pip</pre>
 
->references
+>References
+
 http://gnperdue.github.io/yak-shaving/osx/python/2014/05/10/statsmodels.html
+
 http://angelzou.github.io/06-08-2015-update-pip-with-read-timeout-error.html
