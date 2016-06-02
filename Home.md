@@ -1,1 +1,1 @@
-<<GolbalTOC()>>
+<GolbalTOC()>
