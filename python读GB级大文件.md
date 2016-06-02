@@ -20,8 +20,7 @@ with open('...') as f:
 
 
 ### Read In Chunks
-这是正常情况下大家都会想到的办法，就是将大文件分割成若干小文件处理，处理完每个小文件后释放该部分内存。这里用了 iter & yield：
-可以参照之前的这篇文《python提高读文件效率》
+这是正常情况下大家都会想到的办法，就是将大文件分割成若干小文件处理，处理完每个小文件后释放该部分内存。可以参照之前的这篇文《python提高读文件效率》
 >https://github.com/Shuang0420/Shuang0420.github.io/wiki/python%E6%8F%90%E9%AB%98%E8%AF%BB%E6%96%87%E4%BB%B6%E6%95%88%E7%8E%87
 
 代码如下
