@@ -37,8 +37,7 @@ newFile()
 
 ### 转gbk输出
 先不管那些奇怪的^@^F等字符，转成gbk编码写入文件，加个encode就行啦
-<pre> 
-doc = doc.encode('gbk','ignore')
+<pre> doc = doc.encode('gbk','ignore')
 doc = "".join(doc.split())
 fw.write("".join(doc)+"\n")
 </pre>
@@ -53,8 +52,7 @@ fw.write("".join(doc)+"\n")
 <pre>baike_url_part_000.chinese: data</pre>
 
 在 -i 看一下？好吧……binary。。
-<pre>
-file -i baike_url_part_000.chinese
+<pre>file -i baike_url_part_000.chinese
 baike_url_part_000.chinese: application/octet-stream; charset=binary</pre>
 
 好了，这时候就要用神器啦！傻瓜命令行工具enca -- 不但能智能识别文件的编码，而且还支持成批转换！心动了吗？心动不如行动！来！安装！so easy~  　　
@@ -72,8 +70,7 @@ enca -L zh_CN -x UTF-8 < file1 > file2
 enca -L zh_CN -x utf-8 * </pre>  
 
 这里我们这么用
-<pre>
-$ enca -L zh_CN baike_url_part_000.chinese 
+<pre>$ enca -L zh_CN baike_url_part_000.chinese 
 Simplified Chinese National Standard; GB2312
 </pre>
 
@@ -82,7 +79,7 @@ Simplified Chinese National Standard; GB2312
 export LC_ALL=
 </pre>
 
-关于locale，强烈推荐看看[](http://www.linuxsky.org/doc/desktop/200704/20.html Locale 详解)，然后搞明白以下三个环境变量的优先级：LC_ALL>LC_*>LANG。locale相关的各个环境变量的作用参见[](https://help.ubuntu.com/community/EnvironmentVariables#Locale_setting_variables 这里)。
+关于locale，强烈推荐看看![](http://www.linuxsky.org/doc/desktop/200704/20.html Locale 详解)，然后搞明白以下三个环境变量的优先级：LC_ALL>LC_*>LANG。locale相关的各个环境变量的作用参见![](https://help.ubuntu.com/community/EnvironmentVariables#Locale_setting_variables 这里)。
 
 ### 处理^@^F^A等特殊字符
 虽然可以显示了，但中间还有许多不能识别的字符
@@ -96,7 +93,9 @@ export LC_ALL=
 <pre>sed -i "s/[\x00]/ /g" baike_url_part_000.chinese </pre>
 
 然而不可见字符这么多，总不能一个个替换吧！在python中直接用正则做替换，在split前加上一行代码
-<pre>doc = re.sub(r'[\x00-\x0F]+',' ', doc)</pre>
+<pre>doc = re.sub(r'[\x00-\x0F]+',' ', doc)
+doc = "".join(doc.split())
+fw.write("".join(doc)+"\n")</pre>
 
 这样，才算真正解决了这里的乱码问题。
 ![](http://7xu83c.com1.z0.glb.clouddn.com/%E6%AD%A3%E7%A1%AE.png)
