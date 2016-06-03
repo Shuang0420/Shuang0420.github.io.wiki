@@ -55,6 +55,7 @@ fw.write("".join(doc)+"\n")
 <pre>file -i baike_url_part_000.chinese
 baike_url_part_000.chinese: application/octet-stream; charset=binary</pre>
 
+### 傻瓜命令行工具enca
 好了，这时候就要用神器啦！傻瓜命令行工具enca -- 不但能智能识别文件的编码，而且还支持成批转换！心动了吗？心动不如行动！来！安装！so easy~  　　
 <pre>sudo apt-get install enca</pre>
 
@@ -74,12 +75,13 @@ enca -L zh_CN -x utf-8 * </pre>
 Simplified Chinese National Standard; GB2312
 </pre>
 
+### locale
 发现是GB2312,说明不是代码的问题。但是为什么显示出来是乱码呢？那只是因为显示的时候使用的字符编码方式和实际内容的字符编码不一致，所以解决方式当然就是双方都用同一种编码方式喽。简单的命令就可以实现啦
 <pre>
 export LC_ALL=
 </pre>
 
-关于locale，强烈推荐看看![](http://www.linuxsky.org/doc/desktop/200704/20.html Locale 详解)，然后搞明白以下三个环境变量的优先级：LC_ALL>LC_*>LANG。locale相关的各个环境变量的作用参见![](https://help.ubuntu.com/community/EnvironmentVariables#Locale_setting_variables 这里)。
+关于locale，强烈推荐看看[](http://www.linuxsky.org/doc/desktop/200704/20.html "Locale 详解")，然后搞明白以下三个环境变量的优先级：LC_ALL>LC_*>LANG。locale相关的各个环境变量的作用参见![](https://help.ubuntu.com/community/EnvironmentVariables#Locale_setting_variables "这里")。
 
 ### 处理^@^F^A等特殊字符
 虽然可以显示了，但中间还有许多不能识别的字符
