@@ -22,11 +22,12 @@ ImportError: dlopen(/usr/local/Cellar/python/2.7.11/Frameworks/Python.framework/
 </pre>
 
 
-### 解决
-替换_io.so文件
+### 解决 -- 替换_io.so文件
 1. 找到文件
 <pre>
 sudo find / -name _io.so
+</pre>
+<pre>
 /Applications/Dropbox.app/Contents/Resources/lib/python2.7/lib-dynload/_io.so
 /Applications/Google Drive.app/Contents/Resources/lib/python2.7/lib-dynload/_io.so
 find: /dev/fd/3: Not a directory
