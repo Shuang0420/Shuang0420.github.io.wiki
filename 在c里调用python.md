@@ -34,7 +34,7 @@ $ gcc -I/usr/local/lib/python2.7.11 -o inferDocVec inferDocVec.c -lpython2.7
 $ ./inferDocVec
 </pre>
 
-### 调用的inferSingleDocVec文件
+调用的inferSingleDocVec文件
 <pre>
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
