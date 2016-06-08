@@ -3,7 +3,6 @@
 #include <python2.7/Python.h>
 #include <stdio.h>
 #include <stdlib.h>
-
 void test1(){
   Py_Initialize();//初始化python
   char *test = "奖励";
@@ -16,21 +15,24 @@ void test1(){
   pFunc = PyObject_GetAttrString(pModule, "getDocVec");//直接获取模块中的函数
   pArg= Py_BuildValue("(s)", test);
   result = PyEval_CallObject(pFunc, pArg); //调用直接获得的函数，并传递参数；这里得到的是一个list
-  for (int i = 0; i < PyList_Size(result); i++) {
+  <code>for (int i = 0; i < PyList_Size(result); i++) {</code>
     printf("%f\t", PyFloat_AsDouble(PyList_GetItem(result, (Py_ssize_t)i)));//打印每一个元素
   }
   Py_Finalize(); //释放python
 //  return;
 }
-
 int main(int argc, char* argv[])
 {
     test1();
     return 0;
 }
-
 </pre>
 
+编译运行
+<pre>
+$ gcc -I/usr/local/lib/python2.7.11 -o inferDocVec inferDocVec.c -lpython2.7
+$ ./inferDocVec
+</pre>
 
 ### 调用的inferSingleDocVec文件
 <pre>
