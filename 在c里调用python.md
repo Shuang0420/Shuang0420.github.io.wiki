@@ -58,5 +58,8 @@ def getDocVec(doc_words):
     return (list)(invec)
 </pre>
 
-关于如何将python文件转为模块，详见之前的一篇博文。
-https://github.com/Shuang0420/Shuang0420.github.io/wiki/python----%E5%B0%86%E8%87%AA%E5%B7%B1%E5%86%99%E7%9A%84py%E6%96%87%E4%BB%B6%E4%BD%9C%E4%B8%BA%E6%A8%A1%E5%9D%97%E5%AF%BC%E5%85%A5
+关于如何将python文件转为模块，详见之前的一篇博文[python 将自己写的py文件作为模块导入](https://github.com/Shuang0420/Shuang0420.github.io/wiki/python----%E5%B0%86%E8%87%AA%E5%B7%B1%E5%86%99%E7%9A%84py%E6%96%87%E4%BB%B6%E4%BD%9C%E4%B8%BA%E6%A8%A1%E5%9D%97%E5%AF%BC%E5%85%A5)
+
+>参考链接
+>>https://www.daniweb.com/programming/software-development/threads/237529/what-does-pyarg_parse-do-in-detail
+>>http://stackoverflow.com/questions/5079570/writing-a-python-c-extension-how-to-correctly-load-a-pylistobject
