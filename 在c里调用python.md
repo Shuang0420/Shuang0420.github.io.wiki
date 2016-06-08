@@ -18,6 +18,12 @@ void test1(){
   <code>for (int i = 0; i < PyList_Size(result); i++) {</code>
     printf("%f\t", PyFloat_AsDouble(PyList_GetItem(result, (Py_ssize_t)i)));//打印每一个元素
   }
+  //下面代码适用于返回值为字符串的情况
+  //char* s=NULL;
+  //PyArg_Parse(result, "s", &s); 
+  //for (int i=0;s[i]!='\0';i++){
+   // printf("%c",s[i]);
+ // }
   Py_Finalize(); //释放python
 //  return;
 }
