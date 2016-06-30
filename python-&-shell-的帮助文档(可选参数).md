@@ -35,6 +35,8 @@ usage ()
 }
 </pre>
 
+[参考](http://www.ibm.com/developerworks/cn/linux/shell/bash/bashfv/)
+
 ### getopts 代码实例
 <pre>
 while getopts ":c:f:o:s:h" opt
