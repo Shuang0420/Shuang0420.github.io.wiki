@@ -1,0 +1,1 @@
+[矩阵常用](http://www.cnblogs.com/smallpi/p/4550361.html)
