@@ -1,4 +1,4 @@
-[原链接](http://www.cnblogs.com/rollenholt/archive/2012/04/23/2466179.html)
+[原链接](http://www.cnblogs.com/rollenholt/archive/2012/04/23/2466179.html)<br >
 关于python文件操作
 总是记不住API。昨晚写的时候用到了这些，但是没记住，于是就索性整理一下吧：
 
