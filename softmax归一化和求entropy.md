@@ -1,3 +1,11 @@
+# 模块
+```
+import scipy as sp
+from scipy import stats
+import numpy as np
+from sklearn import preprocessing
+```
+
 # softmax归一化
 ```
 def softmax(x):
