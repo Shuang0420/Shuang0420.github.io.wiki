@@ -37,3 +37,5 @@ for d in data:
 max(data_dict.values())
 </pre>
               
+[Python中的结构化数据分析利器-Pandas简介](http://cloga.info/python/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/2013/09/17/pandas_intro/)
+[pandas入门](http://pda.readthedocs.io/en/latest/chp5.html)
