@@ -12,6 +12,7 @@ conn= MySQLdb.connect(
 cur = conn.cursor()
 cur.execute("USE yibotDB")</pre>
 
+
 ### 查询数据
 <pre>
 try:
