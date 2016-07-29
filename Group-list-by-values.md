@@ -52,3 +52,7 @@ output
 >>> iterator.next()
 ('2009-09-03', <itertools._grouper object at 0x95e0aec>)
 ```
+
+[python itertools_groupby使用示例（转）](http://heipark.iteye.com/blog/1857052)
+[itertools — Functions creating iterators for efficient looping
+](https://docs.python.org/2/library/itertools.html)
