@@ -41,3 +41,14 @@ output
 ('2009-09-06', 33)
 --------------------
 ```
+
+注意这里都是 iter 对象
+```
+>>> iterator = groupby(things, itemgetter(0))
+>>> iterator
+<itertools.groupby object at 0x95d3acc>
+>>> iterator.next()
+('2009-09-02', <itertools._grouper object at 0x95e0d0c>)
+>>> iterator.next()
+('2009-09-03', <itertools._grouper object at 0x95e0aec>)
+```
