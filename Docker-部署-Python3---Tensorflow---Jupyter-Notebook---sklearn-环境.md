@@ -24,6 +24,9 @@ You can change /$(pwd)/notebooks by any path on the local system. If the folder 
 ## Use Jupyter Notebook and Tensorboard in the same time
 ```
 $ docker run  --name notebooks -d -v /$(pwd)/notebooks:/notebooks -v /$(pwd)/logs:/logs -p 8888:8888 dash00/tensorflow-python3-jupyter /run_jupyter.sh --allow-root --NotebookApp.token=''
+```
+
+```
 $ docker run  --name board -d -v /$(pwd)/logs:/logs -p 6006:6006 dash00/tensorflow-python3-jupyter tensorboard --logdir /logs
 ```
 
