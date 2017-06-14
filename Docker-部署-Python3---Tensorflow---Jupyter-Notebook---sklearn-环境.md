@@ -1,4 +1,4 @@
-Tensorflow + Python3 + Jupyter Notebook + sklearn
+Tensorflow + Python3 + Jupyter Notebook + sklearn 环境部署。
 
 [](https://hub.docker.com/r/dash00/tensorflow-python3-jupyter/)
 
